@@ -1,0 +1,31 @@
+# 数据、模型、缓存、虚拟环境：只留在本地
+/data/
+/models/
+/cache/
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# 密钥与本机配置
+.env
+.env.*
+/env.ps1
+
+# 模型权重 / 向量库文件（防止误放到其他目录）
+*.safetensors
+*.bin
+*.pt
+*.onnx
+*.sqlite3
+
+# IDE / 系统
+.idea/
+.vscode/
+.claude/
+.DS_Store
+Thumbs.db
